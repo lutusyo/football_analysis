@@ -1,0 +1,11 @@
+@"
+fa_env/
+__pycache__/
+*.pyc
+*.pt
+*.mp4
+*.avi
+runs/
+input_videos/
+bus.jpg
+"@ | Set-Content .gitignore
